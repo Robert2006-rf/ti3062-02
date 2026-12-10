@@ -1,5 +1,5 @@
 {
-"meta":{"nombre":"","nn":"02","carrera":"Ingeniería en Informática","urlSis":"https://ti3062-02.pages.dev","urlRepo":"https://github.com/Robert2006-rf/ti3062-02"},
+"meta":{"nombre":"Robert Andres Araos Araya","nn":"02","carrera":"Ingeniería en Informática","urlSis":"https://ti3062-02.pages.dev","urlRepo":"https://github.com/Robert2006-rf/ti3062-02"},
 "prob":{
 "contexto":"Una pyme de servicios informáticos gestiona las mantenciones preventivas y correctivas de los equipos de sus clientes en planillas y papel. Hay pérdida de historial, registros duplicados y sin control de quién accede o modifica la información, que incluye datos de equipos y ubicaciones de clientes.",
 "actores":"Administrador de sistemas (infraestructura y accesos), técnicos de mantención (registran intervenciones), auditor interno (revisa trazabilidad y registros), clientes (reciben el servicio).",
